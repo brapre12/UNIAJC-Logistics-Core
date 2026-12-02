@@ -21,7 +21,6 @@
 11. [Guía de configuración y ejecución del proyecto](#11-guía-de-configuración-y-ejecución-del-proyecto)
 12. [Plan de commits incrementales para Git](#12-plan-de-commits-incrementales-para-git)
 13. [Conclusiones técnicas](#13-conclusiones-técnicas)
-14. [Rúbrica de autoevaluación](#14-rúbrica-de-autoevaluación)
 15. [Diagramas UML](#15-diagramas-uml)
 
 ---
@@ -697,29 +696,12 @@ git push -u origin main
 
 ---
 
-## 14. Rúbrica de autoevaluación
-
-| Criterio                                                                 | Peso  | Implementado | Cómo se comprobó                                                                                     | Cumple | Mejoras posibles                              |
-|--------------------------------------------------------------------------|-------|---------------|-------------------------------------------------------------------------------------------------------|--------|------------------------------------------------|
-| Aplicación correcta de los patrones de diseño                            | 35%   | Sí            | Cada patrón tiene su paquete, su interfaz y al menos una implementación concreta; las pruebas verifican su comportamiento. | Sí     | Añadir patrón Decorator para validadores extras.|
-| Eliminación de condicionales rígidos y cumplimiento de OCP               | 20%   | Sí            | State delega transiciones en los estados concretos; `CatalogoEstrategiasEnvio` resuelve modalidades mediante un registro de fábricas. | Sí | Mantener el registro actualizado al añadir modalidades. |
-| Coherencia y organización entre arquitectura y código                    | 15%   | Sí            | La estructura de paquetes coincide con el diseño documentado; diagramas de clases y secuencia incluidos en `docs/DIAGRAMAS_UML.md`. | Sí | Mantener diagramas sincronizados con cambios futuros. |
-| Integración y funcionamiento del flujo completo                          | 15%   | Sí            | Prueba `ServicioPedidosTest.flujoCompletoExitoso` recorre las transiciones y los observadores en un flujo integrado. | Sí | Añadir más escenarios de error de interfaz. |
-| Pruebas unitarias, manejo de excepciones y validación de resultados      | 15%   | Sí            | La última ejecución compartida reportó 57 pruebas; los cambios actuales requieren repetir `mvn clean test`. Excepciones personalizadas y motivos de rechazo registrados. | Por confirmar tras recompilar | Añadir pruebas con Mockito para aislar dependencias. |
-
-### Ponderación final
-
-No se asigna una nota estimada en este documento. La calificación corresponde al
-docente y depende de la revisión del código, los diagramas, la demostración en
-JavaFX y la ejecución de la suite de pruebas después de los últimos cambios.
-
----
-
-**Fin del documento.**
-
-
-## 15. Diagramas UML
+## 14. Diagramas UML
 
 Los diagramas UML de clases y secuencia se mantienen en el archivo
 [`docs/DIAGRAMAS_UML.md`](docs/DIAGRAMAS_UML.md), en formato Mermaid para que
 puedan visualizarse directamente desde GitHub.
+
+---
+
+**Fin de la documentación técnica del proyecto.**
